@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book a Table | Pixels & Parlor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">🕹️ PIXELS & PARLOR</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu & Games</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reserve.html" class="active">Book a Table</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <h2>📅 Reserve Your Gaming Table</h2>
+        <p>Spaces fill up fast on weekends! Fill out the form below to lock in your spot.</p>
+
+        <form action="#" method="POST">
+            
+            <div class="form-group">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required placeholder="John Doe">
+            </div>
+
+            <div class="form-group">
+                <label for="useremail">Email Address:</label>
+                <input type="email" id="useremail" name="useremail" required placeholder="alex@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="resdate">Reservation Date:</label>
+                <input type="date" id="resdate" name="resdate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="party-size">Number of Guests (1-8):</label>
+                <input type="number" id="party-size" name="party-size" min="1" max="8" required>
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Seating Area:</label>
+                <div class="radio-group">
+                    <label class="radio-option">
+                        <input type="radio" id="arcade" name="zone" value="arcade" checked>
+                        <span>Arcade Alley</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" id="tabletop" name="zone" value="tabletop">
+                        <span>Board Game Parlor</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" id="lounge" name="zone" value="lounge">
+                        <span>VIP Console Lounge</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Special Requests / Specific Game Holds:</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="e.g. Please hold the Monopoly board for us!"></textarea>
+            </div>
+
+            <div class="btn-container">
+                <input type="submit" value="Lock In Reservation">
+                <input type="reset" value="Clear Form">
+            </div>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Pixels & Parlor. Designed with custom external CSS styles.</p>
+    </footer>
+
+</body>
+</html>
